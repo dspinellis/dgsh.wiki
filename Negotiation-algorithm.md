@@ -1,0 +1,35 @@
+Sgsh-aware programs in sgsh pipelines =|=
+* are connected with a socketpair and negotiate through it by passing packets from one end of the sgsh-aware pipleline to the other.
+* have an environment variable SGSH_IN SGSH_OUT set to know on which end they can negotiate.
+* Each program with SGSH_OUT && !SGSH_IN starts the negotiation and continues by reading, writing on its output fd.
+* Programs with SGSH_IN && !SGSH_OUT read and write on their input fd.
+* All other programs start by reading from the input side and writing to the output side, and then alternate I/O directions.
+* The message block contains the graph of connected programs, the # of I/O channels each one provides and requires, and some flags.  (The number can be -1 to denote flexibility.)
+* Each change in the message block increases the block's serial #.
+* Programs that fail their argument processing set the message block error flag.
+* Programs that have seen the same serial # twice, when they see it again:
+   * Run the algorithm to allocate I/O ports along the graph
+   * Set the run flag if a solution is found
+   * Set the error flag and print an error message if the negotiation requests cannot be satisfied
+   * Set the ID of the process that passed them the message block
+* Non-terminal processes that get the message block with the run flag set
+   a second time and terminal processes that get the message block with the run flag set:
+   * Pass the block (except for the process whose ID is set)
+   * Create required output pipes
+   * Read input fds from their input side
+   * Write output fds to their output side
+   * Start running
+* Non-terminal processes that get the message block with the error flag set a second time and terminal processes that get the message block with the error flag set:
+   * Pass the block (except for the process whose ID is set)
+   * Exit with a non-zero exit code
+
+Within the {{ }} block executable commands and {{ }} blocks can offer multiple inputs or outputs.  All other structures offer a single I/O.
+
+At the end of the {{ } block and input an output concentrator
+receives the negotiation ports and plain I/O ports of the commands within the block and negotiates with the block's communicating parties.
+
+When sgsh is run is passes SGSH_IN (if set) to the first process of the script, and SGSH_OUT (if set) to the last one.
+
+To modify the shell, look for cm_group, especially in execude_cmd.c
+
+An sgsh {{ }} block with more than one input and SGSH_IN not set, or more than one output and SGSH_OUT not set terminates with an error.
