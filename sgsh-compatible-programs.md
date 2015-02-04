@@ -1,4 +1,4 @@
-# Examples of sgsh-compatible programs.
+## Examples of sgsh-compatible programs
 
 The following are some interesting sgsh-compatible programs.
 
@@ -14,7 +14,7 @@ The following are some interesting sgsh-compatible programs.
 * _sort_: -m: multiple inputs
 * _sgsh-wrap_ app [args ...] 
 
-# sgsh API for compatible programs
+## sgsh API for compatible programs
 ```c
 /* Each tool in the sgsh graph calls sgsh_negotiate() to take part in
  * peer-to-peer negotiation. A message block is circulated among tools
