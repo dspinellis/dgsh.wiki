@@ -39,9 +39,9 @@ The following are some interesting sgsh-compatible programs.
 /* If negotiation is successful, tools configure input and output 
  * according to the provided file descriptors and then they call
  * sgsh_run to signal that they have set their input/output and
- * are ready for execution (or that they failed). An algorithm verifies that all tools
- * completed this stage too successfully and the function returns
- * success or failure.
+ * are ready for execution (or that they failed). An algorithm
+ * verifies that all tools completed this stage too successfully 
+ * and the function returns success or failure.
  */
 int sgsh_run(int hash);
 ```
