@@ -40,8 +40,8 @@ The following are some interesting sgsh-compatible programs.
 /* If negotiation is successful, tools configure input and output 
  * according to the provided file descriptors and then they call
  * sgsh_run to signal that they have set their input/output and
- * are ready for execution (or that they failed) by setting STATE_RUN
- * or STATE_ERROR. An algorithm
+ * are ready for execution (or that they failed) by setting 
+ * PROT_STATE_RUN or PROT_STATE_ERROR. An algorithm
  * verifies that all tools completed this stage too successfully 
  * and the function returns success or failure.
  */
