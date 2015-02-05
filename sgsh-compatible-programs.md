@@ -14,7 +14,7 @@ The following are some interesting sgsh-compatible programs.
 * _sort_: -m: multiple inputs
 * _sgsh-wrap_ app [args ...] 
 
-## sgsh API for compatible programs
+## Sgsh negotiation API for compatible programs
 ```c
 /* Each tool in the sgsh graph calls sgsh_negotiate() to take part in
  * peer-to-peer negotiation. A message block is circulated among tools
@@ -27,7 +27,8 @@ The following are some interesting sgsh-compatible programs.
  * negotiation phase.
  */
  int sgsh_negotiate(const char *tool_name, /* Input. */
-                    int hash,        /* Identifier. (Distinguish multiple appearances of same tool.) */
+                    int hash,        /* Identifier. (Distinguish multiple 
+                                        appearances of same tool.) */
                     int channels_required, /* How many input channels can take.*/
                     int channels_provided, /* How many output channels can provide. */
                                      /* Output: to fill. */
@@ -39,7 +40,8 @@ The following are some interesting sgsh-compatible programs.
 /* If negotiation is successful, tools configure input and output 
  * according to the provided file descriptors and then they call
  * sgsh_run to signal that they have set their input/output and
- * are ready for execution (or that they failed). An algorithm
+ * are ready for execution (or that they failed) by setting STATE_RUN
+ * or STATE_ERROR. An algorithm
  * verifies that all tools completed this stage too successfully 
  * and the function returns success or failure.
  */
