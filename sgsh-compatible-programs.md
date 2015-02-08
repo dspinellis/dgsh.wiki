@@ -27,6 +27,7 @@ The following are some interesting sgsh-compatible programs.
  * negotiation phase.
  */
  int sgsh_negotiate(const char *tool_name, /* Input. */
+                    int unique_id, /* For multiple appearances of same tool. */
                     int channels_required, /* How many input channels can take.*/
                     int channels_provided, /* How many output channels can provide. */
                                      /* Output: to fill. */
