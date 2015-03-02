@@ -32,7 +32,7 @@ Sgsh-aware programs in sgsh pipelines =|=
 
 Within the {{ }} block executable commands and {{ }} blocks can offer multiple inputs or outputs.  All other structures offer a single I/O.
 
-At the beginning and the end of the {{ } block an input and output concentrator receives the negotiation ports and plain I/O ports of the commands within the block and negotiates with the block's communicating parties.
+At the beginning and the end of the {{ } block an input and output concentrator receives the negotiation ports and plain I/O ports of the commands within the block and negotiates with the block's communicating parties.  Negotiation from multiple input programs is received on ports 0, 3, 4, ... while negotiation to multiple output programs is sent on ports 1, 3, 4 , ...
 
 When sgsh is run it passes SGSH_IN (if set) to the first process of the script, and SGSH_OUT (if set) to the last one.
 
