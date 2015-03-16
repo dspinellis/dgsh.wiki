@@ -2,6 +2,7 @@ Welcome to the sgsh wiki!
 
 Here are the notes for developing the next generation of sgsh:
 
+* [[Unit testing through the Check framework]]
 * [[Negotiation algorithm]]
 * [[Syntax]]
 * [[sgsh-compatible programs]]
