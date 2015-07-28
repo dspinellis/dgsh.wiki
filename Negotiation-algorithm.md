@@ -37,3 +37,11 @@ At the beginning and the end of the {{ } block an input and output concentrator 
 When sgsh is run it passes SGSH_IN (if set) to the first process of the script, and SGSH_OUT (if set) to the last one.
 
 An sgsh {{ }} block with more than one input and SGSH_IN not set, or more than one output and SGSH_OUT not set terminates with an error.
+
+## The workflow in 5 steps
+
+1. Each tool in the sgsh graph registers its identity and constraints on its I/O channel.
+2. The algorithm sets up edge arrays per node for both input and output channel.
+3. The algorithm tries to satisfy the constraints per tool per I/O channel in the most basic way.
+4. The algorithm tries to optimise the solution by leveraging flexible constraints.
+5. Tools receive the appropriate communication endpoints and begin execution.
