@@ -1,7 +1,7 @@
 ### The workflow in 5 steps
 
-1. Each tool in the sgsh graph registers its identity and constraints on its I/O channel.
-2. The algorithm sets up edge arrays per node for both input and output channel.
+1. Each tool in the sgsh graph registers its identity and constraints on its I and O channels.
+2. The algorithm sets up edge arrays per node for both input and output channels.
 3. The algorithm tries to satisfy the constraints per tool per I/O channel in the most basic way.
 4. The algorithm tries to optimise the solution by leveraging flexible constraints.
 5. Tools receive the appropriate communication endpoints and begin execution.
