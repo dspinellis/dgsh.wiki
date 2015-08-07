@@ -1,10 +1,9 @@
-### The workflow in 5 steps
+### The workflow in 4 steps
 
-1. Each tool in the sgsh graph registers its identity and constraints on its I and O channels.
-2. The algorithm records each node's edges for both input and output channels.
-3. The algorithm tries to satisfy the constraints per tool per I/O channel in the most basic way.
-4. The algorithm tries to optimise the solution by leveraging flexible constraints.
-5. Tools receive the appropriate communication endpoints and begin execution.
+1. Each tool in the sgsh graph registers its identity and constraints on its I and O channels. In this way, each node's edges, that is the topology of the graph, for both input and output channels are recorded.
+2. The algorithm tries to satisfy the constraints per tool per I/O channel in the most basic way.
+3. The algorithm tries to optimise the solution by leveraging any flexible constraints of tools in the graph.
+4. Tools receive the appropriate communication endpoints and begin execution.
 
 ### SGSH negotiation specifics
 
