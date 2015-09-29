@@ -4,6 +4,7 @@ The following are some interesting sgsh-compatible programs.
 
 * _scatter_: multiple outputs
 * _gather_: multiple inputs
+* _paste_: multiple inputs
 * _comm_: 3 outputs (file1, file2, both)
 * _grep_: Flags can configure multiple outputs (e.g. matching, non-matching, files, lines, parts)
 * _parallel_: n inputs
@@ -22,9 +23,9 @@ The following are some interesting sgsh-compatible programs.
  * negotiation phase.
  */
  int sgsh_negotiate(const char *tool_name, /* Input. */
-                    int channels_required, /* How many input channels can take.*/
-                    int channels_provided, /* How many output channels can provide. */
-                                     /* Output: to fill. */
+                    int channels_required, /* How many input fds the process can read from.*/
+                    int channels_provided, /* How many output fds the process can write to. */
+                                     /* Return values. */
                     int **input_fds,  /* Input file descriptors. */
                     int *n_input_fds, /* Number of input file descriptors. */
                     int **output_fds, /* Output file descriptors. */
