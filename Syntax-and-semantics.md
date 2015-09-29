@@ -1,4 +1,4 @@
-* _Multipipe_blocks are delimited by `{{` and `}}`
+* _Multipipe_blocks are delimited by `{{` and `}}`.
 * All _sgsh_-compatible processes executing within a _multipipe_ block or connected via a pipe at one of its two ends are setup to participate in an [sgsh negotiation](Negotiation algorithm).
-* Within a _multipipe_ block asynchronously executed commands add their inputs and outputs to the inputs and outputs the block can accommodate
+* Within a _multipipe_ block asynchronously executed commands add their inputs and outputs to the inputs and outputs the block can accommodate.
 * A _multipipe_ block inherits the excess input and output fds created within it.  These are fds left unconnected by the [sgsh negotiation](Negotiation algorithm).
