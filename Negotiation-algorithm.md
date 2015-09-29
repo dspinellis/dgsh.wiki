@@ -7,7 +7,7 @@
 
 ### SGSH negotiation specifics
 
-Sgsh-aware programs in sgsh pipelines =|=
+Sgsh-aware programs within _sgsh_ blocks (`{{` ... `}}`) or connected by a pipe to or from them:
 * are connected with a socketpair and negotiate through it by passing packets from one end of the sgsh-aware pipleline to the other.
 * test two environment variables, `SGSH_IN` and `SGSH_OUT`, to find out on which end they can negotiate.
 * Each program with `SGSH_OUT && !SGSH_IN` starts the negotiation and continues by reading, writing on its output fd.
