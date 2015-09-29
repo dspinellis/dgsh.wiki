@@ -13,6 +13,7 @@ Sgsh-aware programs in sgsh pipelines =|=
 * Each program with `SGSH_OUT && !SGSH_IN` starts the negotiation and continues by reading, writing on its output fd.
 * Programs with `SGSH_IN && !SGSH_OUT` read and write on their input fd.
 * All other programs start by reading from the input side and writing to the output side, and then alternate I/O directions.
+![](images/negotiation.png)
 * The communicated message block contains 
    * the process id of the program that created it,
    * the graph of connected programs, 
