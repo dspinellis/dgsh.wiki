@@ -14,6 +14,7 @@ Sgsh-aware programs in sgsh pipelines =|=
 * Programs with `SGSH_IN && !SGSH_OUT` read and write on their input fd.
 * All other programs start by reading from the input side and writing to the output side, and then alternate I/O directions.
 ![](images/negotiation.png)
+* For example, the negotiation for a graph containing the above processes would happen in the order: a, b, c, d, e, f, e, d, g, d, h, i, h, j, h, d, c, b, k, l, k, b, a.  (A separate negotiation along l, k, b would be dropped by b or later.)
 * The communicated message block contains 
    * the process id of the program that created it,
    * the graph of connected programs, 
