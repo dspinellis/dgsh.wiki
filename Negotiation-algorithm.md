@@ -43,8 +43,9 @@ Sgsh-aware programs within _sgsh_ blocks (`{{` ... `}}`) or connected by a pipe 
 
 Within a {{ }} block executable commands and {{ }} blocks can offer multiple inputs or outputs.  All other structures offer a single I/O.
 
-At the beginning and the end of the {{ } block an input and output concentrator receives the negotiation fds and plain I/O fds of the commands within the block and negotiates with the block's communicating parties.  Negotiation from multiple input programs is received on fds 0, 3, 4, ... while negotiation to multiple output programs is sent on fds 1, 3, 4 , ...
+At the beginning and the end of the {{ }} block an input and output concentrator receives the negotiation fds and plain I/O fds of the commands within the block and negotiates with the block's communicating parties.  Negotiation from multiple input programs is received on fds 0, 3, 4, ... while negotiation to multiple output programs is sent on fds 1, 3, 4 , ...
 
+The concentrator _sgsh-concentrator_ is invoked by the shell with arguments specifying whether it is concentrating input or output, and the number of input or output channels.
 When sgsh is run it passes `SGSH_IN` (if set) to the first process of the script, and `SGSH_OUT` (if set) to the last one.
 
 An sgsh {{ }} block with more than one input and `SGSH_IN` not set, or more than one output and `SGSH_OUT` not set terminates with an error.
