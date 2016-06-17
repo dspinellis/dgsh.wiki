@@ -43,9 +43,29 @@ Sgsh-aware programs within _sgsh_ blocks (`{{` ... `}}`) or connected by a pipe 
 
 Within a {{ }} block executable commands and {{ }} blocks can offer multiple inputs or outputs.  All other structures offer a single I/O.
 
-At the beginning and the end of the {{ }} block an input and output concentrator receives the negotiation fds and plain I/O fds of the commands within the block and negotiates with the block's communicating parties.  Negotiation from multiple input programs is received on fds 0, 3, 4, ... while negotiation to multiple output programs is sent on fds 1, 3, 4 , ...
-
-The concentrator _sgsh-concentrator_ is invoked by the shell with arguments specifying whether it is concentrating input or output, and the number of input or output channels.
 When sgsh is run it passes `SGSH_IN` (if set) to the first process of the script, and `SGSH_OUT` (if set) to the last one.
 
 An sgsh {{ }} block with more than one input and `SGSH_IN` not set, or more than one output and `SGSH_OUT` not set terminates with an error.
+
+### Concentrators
+All programs, even those that support more than one input or output,
+negotiate through exactly one input and one output channel.
+At the beginning and the end of the {{ }} block multiple programs may need to communicate with
+a single one.
+In that case an input or output concentrator gets connected to the negotiation fds of the commands
+within the block and negotiates with the block's communicating parties.
+
+* Negotiation from multiple input programs is received on fds 0, 3, 4, ...
+  while negotiation to multiple output programs is sent on fds 1, 3, 4 , ... as indicated in the figure below.
+
+![](images/concentrators.jpg)
+
+* The concentrator _sgsh-conc_ is invoked by the shell with arguments specifying
+  whether it is concentrating input or output, and the number of input or output channels.
+* Concentrators that get the message block with the run flag set a second time on a given port:
+   * Pass the block (except for the process whose ID is set)
+   * Mark that port as run-ready
+   * Read input fds from run-ready input port(s)
+   * When all ports are marked as run-ready, gather or scatter input fds and write them as output fds to the output port(s)
+   * Exit
+* Two adjacent multipipe blocks are joined by an input concentrator communicating with an output concentrator.
