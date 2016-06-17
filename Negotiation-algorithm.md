@@ -58,7 +58,7 @@ within the block and negotiates with the block's communicating parties.
 * Negotiation from multiple input programs is received on fds 0, 3, 4, ...
   while negotiation to multiple output programs is sent on fds 1, 3, 4 , ... as indicated in the figure below.
 
-![](images/concentrators.jpg)
+![Input concentrator](images/input-conc.png) ![Output concentrator](images/output-conc.png)
 
 * The concentrator _sgsh-conc_ is invoked by the shell with arguments specifying
   whether it is concentrating input or output, and the number of input or output channels.
