@@ -1,6 +1,15 @@
 # Requirements
 * The [Check](https://libcheck.github.io/check/) unit testing framework: [installation instructions](https://libcheck.github.io/check/web/install.html)
-* The [Automake](https://www.gnu.org/software/automake/manual/automake.html) programming tool for automating a build process.
+* make for build management
+* the gcc compiler
+* libtool for library support scripting
+* pkg-config that facilitates compilation 
+* the [automake](https://www.gnu.org/software/automake/manual/automake.html) programming tool for automating a build process.
+
+In debian systems these can all be installed with the one-liner:
+```bash
+sudo apt-get install check make automake gcc libtool pkg-config
+```
 
 # Unit test environment preparation
 ```Makefile
