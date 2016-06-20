@@ -54,6 +54,7 @@ At the beginning and the end of the {{ }} block multiple programs may need to co
 a single one.
 In that case an input or output concentrator gets connected to the negotiation fds of the commands
 within the block and negotiates with the block's communicating parties.
+Thus the concentrators create a ring traversing all edges of the DAG.
 
 * Negotiation from multiple input programs is received on fds 0, 3, 4, ...
   while negotiation to multiple output programs is sent on fds 1, 3, 4 , ... as indicated in the figure below.
