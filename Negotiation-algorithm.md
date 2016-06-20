@@ -28,11 +28,11 @@ Sgsh-aware programs within _sgsh_ blocks (`{{` ... `}}`) or connected by a pipe 
 * Each change in the message block increments the block's serial #.
 * Programs that fail their argument processing set the message block error flag.
 * Programs that see a message block with a creator process id higher than the creator process id of another message block they have already, silently drop it.  This takes care of multiple programs starting the negotiation.
-* Programs that have seen the same serial # twice, when they see it again:
-   * Run the algorithm to allocate I/O ports along the graph
-   * Set the run flag if a solution is found
-   * Set the error flag and print an error message if the negotiation requests cannot be satisfied
-   * Set the ID of the process that passed them the message block
+* A program that sees the same serial # twice, when it sees it again, without the run or error flags set, it:
+   * Runs the algorithm to allocate I/O ports along the graph
+   * Sets the run flag if a solution is found
+   * Sets the error flag and print an error message if the negotiation requests cannot be satisfied
+   * Sets the ID of the process that passed them the message block
 * Non-terminal processes that get the message block with the run flag set
    a second time and terminal processes that get the message block with the run flag set:
    * Pass the block (except for the process whose ID is set)
