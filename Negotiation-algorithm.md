@@ -68,7 +68,7 @@ Thus the concentrators create a ring traversing all edges of the DAG.
 
 * The concentrator _sgsh-conc_ is invoked by the shell with arguments specifying
   whether it is concentrating input or output, and the number of input or output channels.
-* Concentrators that get the message block with the run flag set a second time on a given port:
+* Concentrators that get the lowest numbered message block with the run flag set a second time on a given port:
    * Pass the block (except for the process whose ID is set)
    * Mark that port as run-ready
    * Read input fds from run-ready input port(s)
