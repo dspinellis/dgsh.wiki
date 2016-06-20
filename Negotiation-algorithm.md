@@ -56,6 +56,8 @@ In that case an input or output concentrator gets connected to the negotiation f
 within the block and negotiates with the block's communicating parties.
 Thus the concentrators create a ring traversing all edges of the DAG.
 
+* Concentrators are passive components. They do not initiate a negotiation nor do they calculate a solution, they just pass around negotiation blocks.
+
 * Negotiation from multiple input programs is received on fds 0, 3, 4, ...
   while negotiation to multiple output programs is sent on fds 1, 3, 4 , ... as indicated in the figure below.
 
