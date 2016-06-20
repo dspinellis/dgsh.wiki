@@ -15,8 +15,8 @@ Sgsh-aware programs within _sgsh_ blocks (`{{` ... `}}`) or connected by a pipe 
 * All other programs start by reading from the input side and writing to the output side, and then alternate I/O directions.
 * Concentrators (see below) are used to allow each process to have at most one negotiation input and one output.
 ![](images/negotiation.png)
-* For example, the negotiation for a graph containing the above processes would happen in the order: a, b, c, d, e, f, e, X, g, X, h, i, X, j, h, d, c, b, k, l, k, X, a. Note the following.
-   * X are concentrators that are inserted by the shell.
+* For example, the negotiation for a graph containing the above processes would happen in the order: a, X1, b, c, d, X2, e, f, e, X2, g, X2, h, X3, i, X3, j, X3, h, X2, d, c, b, X1, k, l, k, X1, a. Note the following.
+   * X_N_ are concentrators that are inserted by the shell.
    * A separate negotiation along l, k, b would be dropped by b or later.
 * The communicated message block contains 
    * the process id of the program that created it,
