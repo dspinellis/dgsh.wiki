@@ -13,8 +13,11 @@ Sgsh-aware programs within _sgsh_ blocks (`{{` ... `}}`) or connected by a pipe 
 * Each program with `SGSH_OUT && !SGSH_IN` starts the negotiation and continues by reading, writing on its output fd.
 * Programs with `SGSH_IN && !SGSH_OUT` read and write on their input fd.
 * All other programs start by reading from the input side and writing to the output side, and then alternate I/O directions.
+* Concentrators (see below) are used to allow each process to have at most one negotiation input and one output.
 ![](images/negotiation.png)
-* For example, the negotiation for a graph containing the above processes would happen in the order: a, b, c, d, e, f, e, d, g, d, h, i, h, j, h, d, c, b, k, l, k, b, a.  (A separate negotiation along l, k, b would be dropped by b or later.)
+* For example, the negotiation for a graph containing the above processes would happen in the order: a, b, c, d, e, f, e, X, g, X, h, i, X, j, h, d, c, b, k, l, k, X, a. Note the following.
+   * X are concentrators that are inserted by the shell.
+   * A separate negotiation along l, k, b would be dropped by b or later.
 * The communicated message block contains 
    * the process id of the program that created it,
    * the graph of connected programs, 
@@ -22,7 +25,7 @@ Sgsh-aware programs within _sgsh_ blocks (`{{` ... `}}`) or connected by a pipe 
    * the _run_ flag,
    * the _error_ flag,
    * (The number of I/O channels can be -1 to denote flexibility.)
-* Each change in the message block increases the block's serial #.
+* Each change in the message block increments the block's serial #.
 * Programs that fail their argument processing set the message block error flag.
 * Programs that see a message block with a creator process id higher than the creator process id of another message block they have already, silently drop it.  This takes care of multiple programs starting the negotiation.
 * Programs that have seen the same serial # twice, when they see it again:
