@@ -70,7 +70,7 @@ Thus the concentrators create a ring traversing all edges of the DAG.
   whether it is concentrating input or output, and the number of input or output channels.
 * Concentrators that get the lowest numbered message block with the run flag set a second time on a given port:
    * Read the block and pass it to the next port connected to them
-   * Mark a port as run-ready after reading and writing to it once (except for the process whose id is set)
+   * Mark a port as run-ready after reading and writing to it once (except for the process whose id is set; after writing to it, it is marked run ready)
    * Read input fds from run-ready input port(s)
    * When all ports are marked as run-ready, gather or scatter input fds and write them as output fds to the output port(s)
    * Exit
