@@ -43,6 +43,7 @@ Sgsh-aware programs within _sgsh_ blocks (`{{` ... `}}`) or connected by a pipe 
 * Non-terminal processes that get the message block with the error flag set a second time and terminal processes that get the message block with the error flag set:
    * Pass the block (except for the process whose ID is set)
    * Exit with a non-zero exit code
+* At the end of the negotiation, processes have the first input file descriptor provided to them, if any, substitute *stdin* and the first output file descriptor substitute *stdout* respectively.
 
 Within a {{ }} block executable commands and {{ }} blocks can offer multiple inputs or outputs.  All other structures offer a single I/O.
 
