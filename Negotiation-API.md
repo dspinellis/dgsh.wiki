@@ -1,16 +1,37 @@
 ## Sgsh negotiation API for compatible programs
+
 ```c
 /* Each tool in the sgsh graph calls sgsh_negotiate() to take part in
  * peer-to-peer negotiation.
  * The function's return value signifies success (0) or failure (1) of the
  * negotiation phase.
  */
- int sgsh_negotiate(const char *tool_name, /* Input. */
-                    int channels_required, /* How many input fds the process can read from.*/
-                    int channels_provided, /* How many output fds the process can write to. */
-                                     /* Return values. */
-                    int **input_fds,  /* Input file descriptors. */
-                    int *n_input_fds, /* Number of input file descriptors. */
-                    int **output_fds, /* Output file descriptors. */
-                    int *n_output_fds); /* Number of output file descriptors. */
+enum prot_state
+sgsh_negotiate(const char *tool_name, /* Input variable: the program's name */
+                    int *n_input_fds, /* Input/Output variable:
+                                       * number of input file descriptors
+                                       * required. The number may be changed
+                                       * by the API and will reflect the size
+                                       * of the input file descriptor array.
+                                       * If NULL is provided, then 0 or 1
+                                       * is implied and no file descriptor
+                                       * array is returned. The input file
+                                       * descriptor to return (in case of 1)
+                                       * substitutes stdin.
+                                       */
+                    int *n_output_fds,/* Input/Output variable:
+                                       * number of output file descriptors
+                                       * provided. The semantics for n_input_fds
+                                       * apply here respectively.
+                                       */
+                    int **input_fds,  /* Output variable:
+                                       * input file descriptor array
+                                       * The caller has the responsbility
+                                       * to free the array.
+                                       */
+                    int **output_fds);/* Output variable:
+                                       * output file descriptor array
+                                       * The caller has the responsbility
+                                       * to free the array.
+                                       */
 ```
