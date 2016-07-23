@@ -6,7 +6,7 @@ The following are some interesting sgsh-compatible programs.
 * [ ] _gather_: multiple inputs
 * [X] _paste_: multiple inputs
 * [X] _comm_: 2 inputs, up to 3 outputs (file1, file2, both)
-* [] _grep_: Flags can configure multiple outputs (e.g. matching, non-matching, files, lines, parts)
+* [ ] _grep_: Flags can configure multiple outputs (e.g. matching, non-matching, files, lines, parts)
 * [ ] _fgrep_: Up to two inputs
 * [ ] _parallel_: n inputs
 * [X] _diff_: 2 inputs
