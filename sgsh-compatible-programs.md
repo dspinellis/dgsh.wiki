@@ -6,7 +6,15 @@ The following are some interesting sgsh-compatible programs.
 * [ ] _gather_: multiple inputs
 * [X] _paste_: multiple inputs
 * [X] _comm_: 2 inputs, up to 3 outputs (file1, file2, both)
-* [ ] _grep_: multiple inputs, flags can configure up to 7 different outputs, that is, ignore case distinctions in matching lines (-i), non-matching files (-L), matching files (-l), matching parts of a line (-o), non-matching lines (-v), matching words (-w), and matching a whole line (-x). The outputs will be provided in this order, the order the appear in grep's manual page
+* [ ] _grep_: multiple inputs, flags can configure up to 7 different outputs, that is:
+  1. ignore case distinctions in matching lines (-i)
+  2. non-matching files (-L)
+  3. matching files (-l)
+  4. matching parts of a line (-o)
+  5. non-matching lines (-v)
+  6. matching words (-w)
+  7. and matching a whole line (-x)  
+The outputs will be provided in this order, the order the appear in grep's manual page
 * [ ] _fgrep_: Up to two inputs
 * [ ] _parallel_: n inputs
 * [X] _diff_: 2 inputs
@@ -20,4 +28,3 @@ The following are some interesting sgsh-compatible programs.
       in the negotiation.
 
 Although any program taking multiple files as arguments could be made to receive multiple _sgsh_ inputs, doing so would provide excessive flexibility to negotiations without providing commensurate utility.
-
