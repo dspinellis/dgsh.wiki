@@ -6,11 +6,11 @@ The following are some interesting sgsh-compatible programs.
 * [ ] _gather_: multiple inputs
 * [X] _paste_: multiple inputs
 * [X] _comm_: 2 inputs, up to 3 outputs (file1, file2, both)
-* [ ] _grep_: multiple inputs, flags can configure up to 14 different output combinations, that is:
-  * matching files (-l) or non-matching files (-L), which can not be combined with the other flags that follow
-  * matching pattern in lines (-w, the default) or non-matching lines (-v), each of which can be combined with the following:
-    * ignore case distinctions in matching lines (-i)
-    * matching parts of a line (-o) or matching a whole line (-x)  
+* [X] _grep_: multiple inputs, flags configure 4 different outputs, that is:
+  * matching files (-l)
+  * non-matching files (-L)
+  * matching pattern in lines (-w)
+  * non-matching lines (-v)
 The outputs will be provided in the order of the arguments passed.
 * [ ] _fgrep_: Up to two inputs
 * [ ] _parallel_: n inputs
