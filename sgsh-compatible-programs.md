@@ -10,7 +10,7 @@ The following are some interesting sgsh-compatible programs.
   * matching files (-l)
   * non-matching files (-L)
   * matching pattern in lines (-w)
-  * non-matching lines (-v)
+  * non-matching lines (-v)  
 The outputs will be provided in the order of the arguments passed.
 * [ ] _fgrep_: Up to two inputs
 * [ ] _parallel_: n inputs
