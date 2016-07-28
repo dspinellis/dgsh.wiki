@@ -12,7 +12,7 @@ The following are some interesting sgsh-compatible programs.
   * matching pattern in lines (-w)
   * non-matching lines (-v)  
 The outputs will be provided in the order of the arguments passed.
-* [ ] _fgrep_: Up to two inputs
+* [X] _grep -F_: multiple inputs
 * [ ] _parallel_: n inputs
 * [X] _diff_: 2 inputs
 * [X] _join_: 2 inputs
