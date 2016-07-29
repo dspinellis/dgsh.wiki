@@ -2,7 +2,7 @@
 
 The following are some interesting sgsh-compatible programs.
 
-* [ ] _scatter_: multiple outputs
+* [X] _scatter_: multiple outputs
 * [ ] _gather_: multiple inputs
 * [X] _paste_: multiple inputs
 * [X] _comm_: 2 inputs, up to 3 outputs (file1, file2, both)
