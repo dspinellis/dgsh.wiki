@@ -1,13 +1,13 @@
-## Sgsh negotiation API for compatible programs
+## Dgsh negotiation API for compatible programs
 
 ```c
-/* Each tool in the sgsh graph calls sgsh_negotiate() to take part in
+/* Each tool in the sgsh graph calls dgsh_negotiate() to take part in
  * peer-to-peer negotiation.
- * The function's return value signifies success (0) or failure (1) of the
+ * The function's return value signifies success (0) or failure (4) of the
  * negotiation phase.
  */
 enum prot_state
-sgsh_negotiate(const char *tool_name, /* Input variable: the program's name */
+dgsh_negotiate(const char *tool_name, /* Input variable: the program's name */
                     int *n_input_fds, /* Input/Output variable:
                                        * number of input file descriptors
                                        * required. The number may be changed
