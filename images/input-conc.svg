@@ -16,7 +16,7 @@
    version="1.1"
    inkscape:version="0.91 r13725"
    sodipodi:docname="input-conc.svg"
-   inkscape:export-filename="C:\dds\src\sysutil\sgsh.wiki\images\output-conc.png"
+   inkscape:export-filename="/Users/mfg/Dropbox/PhD/Publications/dds/sgsh/sgsh.wiki/images/input-conc.png"
    inkscape:export-xdpi="121.03"
    inkscape:export-ydpi="121.03">
   <defs
@@ -89,15 +89,15 @@
      inkscape:pageopacity="0.0"
      inkscape:pageshadow="2"
      inkscape:zoom="1.979899"
-     inkscape:cx="215.11506"
+     inkscape:cx="214.35745"
      inkscape:cy="522.26173"
      inkscape:document-units="px"
      inkscape:current-layer="layer1"
      showgrid="false"
-     inkscape:window-width="2880"
-     inkscape:window-height="1695"
-     inkscape:window-x="-5"
-     inkscape:window-y="-5"
+     inkscape:window-width="1440"
+     inkscape:window-height="824"
+     inkscape:window-x="0"
+     inkscape:window-y="1"
      inkscape:window-maximized="1" />
   <metadata
      id="metadata7">
@@ -107,7 +107,7 @@
         <dc:format>image/svg+xml</dc:format>
         <dc:type
            rdf:resource="http://purl.org/dc/dcmitype/StillImage" />
-        <dc:title></dc:title>
+        <dc:title />
       </cc:Work>
     </rdf:RDF>
   </metadata>
@@ -177,50 +177,54 @@
          sodipodi:role="line"
          id="tspan5810"
          x="111.62186"
-         y="522.0321"></tspan></text>
+         y="522.0321" /></text>
     <text
        xml:space="preserve"
-       style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:10px;line-height:125%;font-family:Sans;-inkscape-font-specification:Sans;text-align:start;letter-spacing:0px;word-spacing:0px;writing-mode:lr-tb;text-anchor:start;fill:#000000;fill-opacity:1;stroke:none;stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1"
-       x="144.95689"
-       y="434.65393"
+       style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:23.98558998px;line-height:125%;font-family:Sans;-inkscape-font-specification:Sans;text-align:start;letter-spacing:0px;word-spacing:0px;writing-mode:lr-tb;text-anchor:start;fill:#000000;fill-opacity:1;stroke:none;stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1"
+       x="158.19731"
+       y="380.798"
        id="text5852"
-       sodipodi:linespacing="125%"><tspan
+       sodipodi:linespacing="125%"
+       transform="scale(0.87659055,1.1407835)"><tspan
          sodipodi:role="line"
          id="tspan5854"
-         x="144.95689"
-         y="434.65393">0</tspan></text>
+         x="158.19731"
+         y="380.798">0</tspan></text>
     <text
        xml:space="preserve"
-       style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:10px;line-height:125%;font-family:Sans;-inkscape-font-specification:Sans;text-align:start;letter-spacing:0px;word-spacing:0px;writing-mode:lr-tb;text-anchor:start;fill:#000000;fill-opacity:1;stroke:none;stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1"
-       x="153.03812"
-       y="533.64886"
+       style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:26.59386444px;line-height:125%;font-family:Sans;-inkscape-font-specification:Sans;text-align:start;letter-spacing:0px;word-spacing:0px;writing-mode:lr-tb;text-anchor:start;fill:#000000;fill-opacity:1;stroke:none;stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1"
+       x="130.72363"
+       y="559.40668"
        id="text5856"
-       sodipodi:linespacing="125%"><tspan
+       sodipodi:linespacing="125%"
+       transform="scale(1.0486947,0.95356637)"><tspan
          sodipodi:role="line"
          id="tspan5858"
-         x="153.03812"
-         y="533.64886">3</tspan></text>
+         x="130.72363"
+         y="559.40668">3</tspan></text>
     <text
        xml:space="preserve"
-       style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:10px;line-height:125%;font-family:Sans;-inkscape-font-specification:Sans;text-align:start;letter-spacing:0px;word-spacing:0px;writing-mode:lr-tb;text-anchor:start;fill:#000000;fill-opacity:1;stroke:none;stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1"
-       x="151.01781"
-       y="639.7149"
+       style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:27.795681px;line-height:125%;font-family:Sans;-inkscape-font-specification:Sans;text-align:start;letter-spacing:0px;word-spacing:0px;writing-mode:lr-tb;text-anchor:start;fill:#000000;fill-opacity:1;stroke:none;stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1"
+       x="130.27475"
+       y="667.76904"
        id="text5860"
-       sodipodi:linespacing="125%"><tspan
+       sodipodi:linespacing="125%"
+       transform="scale(1.0438541,0.95798828)"><tspan
          sodipodi:role="line"
          id="tspan5862"
-         x="151.01781"
-         y="639.7149">4</tspan></text>
+         x="130.27475"
+         y="667.76904">4</tspan></text>
     <text
        xml:space="preserve"
-       style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:10px;line-height:125%;font-family:Sans;-inkscape-font-specification:Sans;text-align:start;letter-spacing:0px;word-spacing:0px;writing-mode:lr-tb;text-anchor:start;fill:#000000;fill-opacity:1;stroke:none;stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1"
-       x="557.60419"
-       y="535.66919"
+       style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:27.96127701px;line-height:125%;font-family:Sans;-inkscape-font-specification:Sans;text-align:start;letter-spacing:0px;word-spacing:0px;writing-mode:lr-tb;text-anchor:start;fill:#000000;fill-opacity:1;stroke:none;stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1"
+       x="542.83264"
+       y="548.22748"
        id="text5864"
-       sodipodi:linespacing="125%"><tspan
+       sodipodi:linespacing="125%"
+       transform="scale(1.0234441,0.97709294)"><tspan
          sodipodi:role="line"
          id="tspan5866"
-         x="557.60419"
-         y="535.66919">1</tspan></text>
+         x="542.83264"
+         y="548.22748">1</tspan></text>
   </g>
 </svg>
