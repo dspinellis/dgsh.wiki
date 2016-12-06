@@ -23,4 +23,4 @@ make test-negotiate
 
 # How to add unit tests
 * [Tutorial](https://libcheck.github.io/check/doc/check_html/check_3.html#Tutorial) on the use of the Check unit testing framework
-* [Existing dgsh unit tests](https://github.com/dspinellis/dgsh/blob/NG/test/negotiate/tests/check_negotiate.c)
+* [Existing dgsh unit tests](https://github.com/dspinellis/dgsh/blob/master/test/negotiate/tests/check_negotiate.c)
