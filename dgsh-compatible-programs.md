@@ -1,9 +1,9 @@
-## Examples of sgsh-compatible programs
+## Examples of dgsh-compatible programs
 
-The following are some interesting sgsh-compatible programs.
+The following are some interesting dgsh-compatible programs.
 
 * [X] _scatter_: multiple outputs
-* [ ] _gather_: multiple inputs
+* [X] _gather_: multiple inputs
 * [X] _paste_: multiple inputs
 * [X] _comm_: 2 inputs, up to 3 outputs (file1, file2, both)
 * [X] _grep_: multiple inputs, flags configure 4 different outputs, that is:
@@ -12,7 +12,6 @@ The following are some interesting sgsh-compatible programs.
   * matching pattern in lines (-w)
   * non-matching lines (-v)  
 The outputs will be provided in the order of the arguments passed.
-* [X] _grep -F_: multiple inputs
 * [ ] _parallel_: n inputs
 * [X] _diff_: 2 inputs
 * [X] _join_: 2 inputs
@@ -20,8 +19,7 @@ The outputs will be provided in the order of the arguments passed.
 * [ ] _sed_: multiple outputs (as arguments to a modified `w` command)
 * [X] _sort_: -m: multiple inputs
 * [ ] _tar_: up to two outputs (`-cf -` and `-v`)
-* [X] _sgsh-wrap_ app [args ...]: Can package an arbitrary program to make it _sgsh_-compatible.  
-      This is automatically added by the shell to all non-sgsh programs in multipipe blocks, so that they can take part
+* [X] _dgsh-wrap_ app [args ...]: Can package an arbitrary program to make it _dgsh_-compatible so that they can take part
       in the negotiation.
 
-Although any program taking multiple files as arguments could be made to receive multiple _sgsh_ inputs, doing so would provide excessive flexibility to negotiations without providing commensurate utility.
+Although any program taking multiple files as arguments could be made to receive multiple _dgsh_ inputs, doing so would provide excessive flexibility to negotiations without providing commensurate utility.
