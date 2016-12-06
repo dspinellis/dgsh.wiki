@@ -17,7 +17,7 @@ Dgsh-aware programs within _dgsh_ blocks (`{{` ... `}}`) or connected by a pipe 
 * All other programs start by reading from the input side and writing to the output side, and then alternate I/O directions.
 * Concentrators (see below) are used to allow each process to have at most one negotiation input and one output. In addition, if more than one programs with `DGSH_OUT && !DGSH_IN` are present, a concentrator starts the negotiation.
 ![](images/negotiation.png)
-* For example, the negotiation for a graph containing the above processes would happen in the order: a, X1, b, c, d, X2, e, f, e, X2, g, X2, h, X3, i, X3, j, X3, h, X2, d, c, b, X1, k, l, k, X1, a. Note the following.
+* For example, the negotiation for a graph containing the above processes would happen in the order: X0, a, X1, b, c, d, X2, e, f, e, X2, g, X2, h, X3, i, X3, j, X3, h, X2, d, c, b, X1, k, l, X0. Note the following.
    * X_N_ are concentrators that are inserted by the shell.
 * The communicated message block contains 
    * the process id of the program that created it,
