@@ -1,5 +1,3 @@
-## Branching for Unix tools
-
 Local modifications take place in the `master` branch.
 Upstream changes can be merged through the `mirror` branch.
 
