@@ -7,12 +7,14 @@ The following are some interesting dgsh-compatible programs.
 * [X] _paste_: multiple inputs
 * [X] _comm_: 2 inputs, up to 3 outputs (file1, file2, both)
 * [X] _grep_: multiple inputs, flags configure 4 different outputs, that is:
+  * matching line where pattern is found (--matching-line)
+  * count of matches (-c)
   * matching files (-l)
   * non-matching files (-L)
-  * matching pattern in lines (-w)
+  * matching part of line (-o)
   * non-matching lines (-v)  
 The outputs will be provided in the order of the arguments passed.
-* [ ] _parallel_: n inputs
+* [X] _parallel_: n inputs
 * [X] _diff_: 2 inputs
 * [X] _join_: 2 inputs
 * [ ] _awk_: multiple inputs (specified in the predicate)
